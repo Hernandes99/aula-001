@@ -1,3 +1,1 @@
-# aula-001
-
-[Edit in StackBlitz next generation editor ⚡️](https://stackblitz.com/~/github.com/Hernandes99/aula-001)
+hack numero 1 o maior de todos O FANTASMA
